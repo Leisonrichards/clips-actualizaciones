@@ -1,11 +1,11 @@
 {
  "data": {
-  "version": "0.3.1",
-  "archivo": "clipwatcher-0.3.1.bin",
-  "sha256": "e98d0c8ff0bf19af48fbfe230072cf1d5b23942db16d7101d18444e9e249794d",
-  "notas": "Subtitulos arreglados (ya no se pierden frases); publica aunque falle el internet (DNS de respaldo y reintentos); IA mas economica (Haiku); boton de actualizaciones.",
-  "fecha": "2026-11-27 12:18",
-  "anterior": "0.3.0"
+  "version": "0.3.2",
+  "archivo": "clipwatcher-0.3.2.bin",
+  "sha256": "1b6de36324b65977246219d0486c4508106d1be4a2338afb048c2fca2e69e014",
+  "notas": "Nueva direccion de actualizaciones (cuenta Leisonrichards).",
+  "fecha": "2026-11-27 12:23",
+  "anterior": "0.3.1"
  },
- "sig": "dRlCMZ4fVlduAbB07ldBSE1v4IzrbaKocBUUFdkwezi9XJecMwWnfh8ny0IkGznLz5n+tAWBD0gTPXiq6+v5Aw=="
+ "sig": "0ITvndWG89K6S+RgmxZA3CsO68tUa1LkgtHghXAiYSbGU2juUhFEzc8AzdFjhgInRLd8BWT6vYS97CA4YhrNAA=="
 }
