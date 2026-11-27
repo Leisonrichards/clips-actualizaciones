@@ -1,0 +1,11 @@
+{
+ "data": {
+  "version": "0.3.1",
+  "archivo": "clipwatcher-0.3.1.bin",
+  "sha256": "e98d0c8ff0bf19af48fbfe230072cf1d5b23942db16d7101d18444e9e249794d",
+  "notas": "Subtitulos arreglados (ya no se pierden frases); publica aunque falle el internet (DNS de respaldo y reintentos); IA mas economica (Haiku); boton de actualizaciones.",
+  "fecha": "2026-11-27 12:18",
+  "anterior": "0.3.0"
+ },
+ "sig": "dRlCMZ4fVlduAbB07ldBSE1v4IzrbaKocBUUFdkwezi9XJecMwWnfh8ny0IkGznLz5n+tAWBD0gTPXiq6+v5Aw=="
+}
